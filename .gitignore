@@ -1,0 +1,15 @@
+*.exe
+*.dll
+*.zip
+*.pdb
+*.log
+*.pem
+*.key
+*.ppk
+id_*
+.env*
+*.local
+*.user
+bin/
+obj/
+.vs/
